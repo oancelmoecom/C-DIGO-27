@@ -1,0 +1,8 @@
+{
+  "name": "CÓDIGO 27",
+  "description": "Programa de execução digital com seis módulos de conteúdo escrito sobre como utilizar inteligência artificial para criar serviços, prospectar clientes e construir novas possibilidades de renda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
